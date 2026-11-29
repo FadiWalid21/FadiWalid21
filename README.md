@@ -26,7 +26,7 @@ I'm a **Software Engineer** who builds full-stack web products, from the databas
 
 I'm adaptable: when a project calls for a different stack, I learn it and use it, so the technology never gets in the way of delivering the right solution.
 
-🎓 B.Sc. Computer Science & Artificial Intelligence, Fayoum University (2024)
+🎓 B.Sc. Computer Science & Artificial Intelligence
 
 ## Tech Stack
 
